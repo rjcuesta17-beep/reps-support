@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Project X Affiliates",
+    "slug": "projectx-affiliate-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0B0F",
+    "scheme": "pxaffiliate",
+    "splash": {
+      "backgroundColor": "#0B0B0F",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.projectx.affiliates"
+    },
+    "android": {
+      "package": "com.projectx.affiliates",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0B0F"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
